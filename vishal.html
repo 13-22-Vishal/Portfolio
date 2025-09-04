@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Product Intern - Thermal Management, EV Club, Analytics, Leadership, and Tech Stack.">
+  <title>Product Intern Portfolio – Vishal Kumar</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <!-- Hero Section -->
+  <header class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-10 px-4 text-center">
+    <h1 class="text-4xl font-bold mb-2">Vishal Kumar</h1>
+    <p class="text-lg mb-4">Product Intern | Design Captain | Analytics Enthusiast</p>
+    <a href="#" id="resume-link" class="inline-block bg-white text-blue-700 font-semibold px-6 py-2 rounded shadow hover:bg-blue-100 transition" aria-label="Download Resume">Download Resume</a>
+  </header>
+
+  <!-- Summary Section -->
+  <section class="max-w-3xl mx-auto mt-8 px-4">
+    <h2 class="text-2xl font-semibold mb-2">Summary</h2>
+    <p class="mb-4">Driven by curiosity and impact, I blend engineering, analytics, and leadership to deliver validated solutions in EV and battery domains. My work is backed by data, community engagement, and a passion for scalable adoption.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="max-w-4xl mx-auto mt-8 px-4 grid gap-8 md:grid-cols-2">
+    <!-- PCM Project -->
+    <div class="bg-white rounded-lg shadow p-6">
+      <h3 class="text-xl font-bold mb-2">Thermal Management of Lithium-ion Batteries using PCM</h3>
+      <p class="mb-2">Developed and validated a hybrid cooling concept for Li-ion batteries using Phase Change Materials (PCM). Metrics validated via ANSYS/COMSOL simulations.</p>
+      <ul class="mb-2 list-disc pl-5">
+        <li>Validated hybrid cooling concept</li>
+        <li>Metrics: <span class="font-semibold">Max Temp, Heat Flux, Battery Stability</span></li>
+        <li><span class="inline-flex items-center"><svg class="w-4 h-4 mr-1 text-blue-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zm1 11H9v-2h2v2zm0-4H9V7h2v2z"/></svg>40+ engaged</span> | Structured feedback</li>
+      </ul>
+      <div class="mt-2">
+        <a href="#" class="text-blue-600 underline" aria-label="View Portfolio PDF">Portfolio PDF (Coming Soon)</a>
+      </div>
+    </div>
+    <!-- EV Club Project -->
+    <div class="bg-white rounded-lg shadow p-6">
+      <h3 class="text-xl font-bold mb-2">Daksh (EV Club) — Design Captain</h3>
+      <p class="mb-2">Led a team of 15+ in designing CAD/CFD subsystems, engaging 100+ community members through workshops and templates.</p>
+      <ul class="mb-2 list-disc pl-5">
+        <li>Team led: <span class="font-semibold">15+</span></li>
+        <li>Community engaged: <span class="font-semibold">100+</span></li>
+        <li>CAD/CFD subsystem design</li>
+        <li>Workshops & design templates</li>
+      </ul>
+      <div class="mt-2">
+        <a href="#" class="text-blue-600 underline" aria-label="View Portfolio PDF">Portfolio PDF (Coming Soon)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Adoption Section -->
+  <section class="max-w-3xl mx-auto mt-8 px-4">
+    <h2 class="text-xl font-semibold mb-2">Driving Adoption</h2>
+    <ul class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <li class="flex items-center"><span class="mr-2"><svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zm1 11H9v-2h2v2zm0-4H9V7h2v2z"/></svg></span>Orientation sessions</li>
+      <li class="flex items-center"><span class="mr-2"><svg class="w-5 h-5 text-yellow-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zm1 11H9v-2h2v2zm0-4H9V7h2v2z"/></svg></span>Design templates</li>
+      <li class="flex items-center"><span class="mr-2"><svg class="w-5 h-5 text-red-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zm1 11H9v-2h2v2zm0-4H9V7h2v2z"/></svg></span>Review checkpoints</li>
+    </ul>
+  </section>
+
+  <!-- Analytics Section -->
+  <section class="max-w-4xl mx-auto mt-8 px-4">
+    <h2 class="text-xl font-semibold mb-2">Analytics & Metrics</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Metrics Table -->
+      <div>
+        <table class="min-w-full bg-white rounded shadow mb-4">
+          <thead>
+            <tr>
+              <th class="py-2 px-4 bg-gray-100">Parameter</th>
+              <th class="py-2 px-4 bg-gray-100">Value</th>
+            </tr>
+          </thead>
+          <tbody id="metrics-table">
+            <!-- Populated by JS -->
+          </tbody>
+        </table>
+      </div>
+      <!-- Attendance Chart -->
+      <div>
+        <canvas id="attendanceChart" aria-label="Attendance Over Time" role="img"></canvas>
+      </div>
+    </div>
+    <!-- Club Analytics Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+      <div class="bg-white rounded shadow p-4 text-center">
+        <div class="text-2xl font-bold" id="attendance-percent">--%</div>
+        <div class="text-gray-600">Attendance %</div>
+      </div>
+      <div class="bg-white rounded shadow p-4 text-center">
+        <div class="text-2xl font-bold" id="task-completion">--%</div>
+        <div class="text-gray-600">Task Completion</div>
+      </div>
+      <div class="bg-white rounded shadow p-4 text-center">
+        <div class="text-2xl font-bold" id="community-engaged">--</div>
+        <div class="text-gray-600">Community Engaged</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack Section -->
+  <section class="max-w-3xl mx-auto mt-8 px-4">
+    <h2 class="text-xl font-semibold mb-2">Tech Stack & Skills</h2>
+    <div class="bg-white rounded shadow p-4 flex flex-wrap gap-2">
+      <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">CAD</span>
+      <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">CFD</span>
+      <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">ANSYS</span>
+      <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">COMSOL</span>
+      <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">SQL</span>
+      <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">JavaScript</span>
+      <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Tailwind</span>
+      <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Node.js</span>
+      <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Express</span>
+      <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">SQLite</span>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="max-w-3xl mx-auto mt-8 px-4 text-center">
+    <h2 class="text-xl font-semibold mb-2">Ready to Connect?</h2>
+    <p class="mb-4">Schedule an interview or reach out for collaboration!</p>
+    <a href="mailto:kumarvishal22900@email.com" class="inline-block bg-indigo-600 text-white px-6 py-2 rounded shadow hover:bg-indigo-700 transition" aria-label="Schedule Interview">Schedule Interview</a>
+  </section>
+
+  <!-- Contact/Feedback Form -->
+  <section class="max-w-3xl mx-auto mt-8 px-4 mb-10">
+    <h2 class="text-xl font-semibold mb-2">Contact & Feedback</h2>
+    <form id="feedback-form" class="bg-white rounded shadow p-6 grid gap-4" aria-label="Contact Form">
+      <div>
+        <label for="name" class="block font-medium">Name</label>
+        <input type="text" id="name" name="name" required class="w-full border rounded px-3 py-2" aria-required="true">
+      </div>
+      <div>
+        <label for="email" class="block font-medium">Email</label>
+        <input type="email" id="email" name="email" required class="w-full border rounded px-3 py-2" aria-required="true">
+      </div>
+      <div>
+        <label for="role" class="block font-medium">Role</label>
+        <select id="role" name="role" required class="w-full border rounded px-3 py-2" aria-required="true">
+          <option value="">Select</option>
+          <option value="peer">Peer</option>
+          <option value="faculty">Faculty</option>
+          <option value="industry">Industry</option>
+        </select>
+      </div>
+      <div>
+        <label for="message" class="block font-medium">Message</label>
+        <textarea id="message" name="message" required class="w-full border rounded px-3 py-2" aria-required="true"></textarea>
+      </div>
+      <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition">Send Feedback</button>
+      <div id="form-status" class="mt-2 text-sm"></div>
+    </form>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

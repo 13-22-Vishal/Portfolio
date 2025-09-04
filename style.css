@@ -1,0 +1,10 @@
+/* Custom styles for subtle animations */
+header, section {
+  transition: box-shadow 0.3s, background 0.3s;
+}
+section:hover {
+  box-shadow: 0 4px 24px rgba(99,102,241,0.08);
+}
+button, a {
+  transition: background 0.2s, color 0.2s;
+}
